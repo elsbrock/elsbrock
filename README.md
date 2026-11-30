@@ -8,9 +8,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (today)
-- [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (1 week ago)
-- [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (1 week ago)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (yesterday)
+- [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (2 weeks ago)
+- [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (2 weeks ago)
 - [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (2 weeks ago)
 - [elsbrock/mautrix-chatto](https://github.com/elsbrock/mautrix-chatto) - Chat with Chatto communities via Matrix. (2 weeks ago)
 
@@ -24,24 +24,24 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.7.0](https://github.com/elsbrock/pinna/releases/tag/v0.7.0), today) - Open, local-first voice satellite OS for the Amazon Echo family
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), yesterday) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.7.0](https://github.com/elsbrock/pinna/releases/tag/v0.7.0), yesterday) - Open, local-first voice satellite OS for the Amazon Echo family
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 2 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.37.0](https://github.com/0xERR0R/blocky/releases/tag/v0.37.0), 1 week ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.6](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.6), 1 week ago)
-- [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 1 week ago) - An application that aims to replace mouse movements with keyboard!
+- [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 2 weeks ago) - An application that aims to replace mouse movements with keyboard!
 
 #### 🔨 Recent pull requests to other projects
 
-- [feat: add opt-in unsigned FIT builds](https://github.com/Gamer92000/cannoli-os-builder/pull/1) on [Gamer92000/cannoli-os-builder](https://github.com/Gamer92000/cannoli-os-builder) (open, 2 days ago)
-- [tflite: read SQUARED\_DIFFERENCE](https://github.com/sonos/tract/pull/3414) on [sonos/tract](https://github.com/sonos/tract) (merged, 1 week ago)
+- [feat: add opt-in unsigned FIT builds](https://github.com/Gamer92000/cannoli-os-builder/pull/1) on [Gamer92000/cannoli-os-builder](https://github.com/Gamer92000/cannoli-os-builder) (open, 3 days ago)
+- [tflite: read SQUARED\_DIFFERENCE](https://github.com/sonos/tract/pull/3414) on [sonos/tract](https://github.com/sonos/tract) (merged, 2 weeks ago)
 - [fix: mark the Giza EVT arch timer always-on](https://github.com/aslater3/LibreEcho-Linux/pull/17) on [aslater3/LibreEcho-Linux](https://github.com/aslater3/LibreEcho-Linux) (open, 2 weeks ago)
 - [fix(esphomed): play the announcement when its preannounce chime fails](https://github.com/aslater3/LibreEcho-UI/pull/535) on [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (merged, 2 weeks ago)
 - [fix(wlan): release every RX reorder hole when the miss timeout expires](https://github.com/aslater3/LibreEcho-mt8163-connectivity/pull/3) on [aslater3/LibreEcho-mt8163-connectivity](https://github.com/aslater3/LibreEcho-mt8163-connectivity) (merged, 2 weeks ago)
 
 #### ⭐ Recent Stars
 
-- [vimma-browser/vimma](https://github.com/vimma-browser/vimma) - A keyboard-first browser for people who live in the terminal. Built on Firefox. (today)
-- [littlekernel/lk](https://github.com/littlekernel/lk) - LK embedded kernel (today)
-- [R0rt1z2/amonet-koboreru](https://github.com/R0rt1z2/amonet-koboreru) - Preloader exploit for some MediaTek based Amazon devices (today)
-- [hieunc229/mailflare](https://github.com/hieunc229/mailflare) - Email for professionals and teams (today)
-- [michidk/sidebyside](https://github.com/michidk/sidebyside) - Open one URL in Firefox, Chromium, Epiphany and more side by side, each a real browser in its own Linux VM ru… (today)
+- [altrup/Framework-2-USB-C-Expansion-Card](https://github.com/altrup/Framework-2-USB-C-Expansion-Card) - A prototype dual usb-c port expansion card for Framework laptops (today)
+- [lonersoft/frameworkLTE](https://github.com/lonersoft/frameworkLTE) - Yet another Framework expansion module - enabling LTE data access (and phone/text capabilities) with a physic… (today)
+- [SpacehuhnTech/framework](https://github.com/SpacehuhnTech/framework) - ESP32-S3 Framework Expansion Card (today)
+- [jyancat/UART-Expansion-Card](https://github.com/jyancat/UART-Expansion-Card) - Design files for the UART expansion card, please note this is a tested and working expansion card. Licensed u… (today)
+- [glx-seven/dual-c_expansioncard](https://github.com/glx-seven/dual-c_expansioncard) - This is a prototype of a dual USB-C expansioncard for the Framework-Laptop (today)
