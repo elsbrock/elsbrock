@@ -24,15 +24,15 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.7.0](https://github.com/elsbrock/pinna/releases/tag/v0.7.0), 4 days ago) - Open, local-first voice satellite OS for the Amazon Echo family
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 5 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.8.0](https://github.com/elsbrock/pinna/releases/tag/v0.8.0), today) - Open, local-first voice satellite OS for the Amazon Echo family
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 6 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.37.0](https://github.com/0xERR0R/blocky/releases/tag/v0.37.0), 1 week ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.6](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.6), 2 weeks ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 2 weeks ago) - An application that aims to replace mouse movements with keyboard!
 
 #### 🔨 Recent pull requests to other projects
 
-- [feat: add opt-in unsigned FIT builds](https://github.com/Gamer92000/cannoli-os-builder/pull/1) on [Gamer92000/cannoli-os-builder](https://github.com/Gamer92000/cannoli-os-builder) (open, 6 days ago)
+- [feat: add opt-in unsigned FIT builds](https://github.com/Gamer92000/cannoli-os-builder/pull/1) on [Gamer92000/cannoli-os-builder](https://github.com/Gamer92000/cannoli-os-builder) (open, 1 week ago)
 - [tflite: read SQUARED\_DIFFERENCE](https://github.com/sonos/tract/pull/3414) on [sonos/tract](https://github.com/sonos/tract) (merged, 2 weeks ago)
 - [fix: mark the Giza EVT arch timer always-on](https://github.com/aslater3/LibreEcho-Linux/pull/17) on [aslater3/LibreEcho-Linux](https://github.com/aslater3/LibreEcho-Linux) (open, 2 weeks ago)
 - [fix(esphomed): play the announcement when its preannounce chime fails](https://github.com/aslater3/LibreEcho-UI/pull/535) on [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (merged, 2 weeks ago)
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [remorses/tuistory](https://github.com/remorses/tuistory) - TMUX for agents. let agents control & test terminal user interfaces. Like Playwright & agent-browser but for… (yesterday)
-- [AppachiTech/suvadu](https://github.com/AppachiTech/suvadu) - Shell history replacement with AI agent tracking and MCP server. Built in Rust, 100% local. (yesterday)
-- [summythq/anathema](https://github.com/summythq/anathema) - Anathema boots Apple's native x86\_64 macOS 27.2 kernel from our own UEFI loader. It doesn't use OpenCore or e… (yesterday)
-- [plougher/squashfs-tools](https://github.com/plougher/squashfs-tools) - tools to create and extract Squashfs filesystems (yesterday)
-- [nikok6/herdr-mirror](https://github.com/nikok6/herdr-mirror) - Unify your local and remote sessions in one window: mirror remote herdr servers into your local sidebar and d… (2 days ago)
+- [qu8n/mddog](https://github.com/qu8n/mddog) - Read Markdown in your terminal like it's on GitHub or Obsidian. (today)
+- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) - Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy too… (today)
+- [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex) - Open-source router and token management gateway (today)
+- [eclipse-biscuit/biscuit](https://github.com/eclipse-biscuit/biscuit) - delegated, decentralized, capabilities based authorization token (today)
+- [M1sterMo/gta2-browser](https://github.com/M1sterMo/gta2-browser) - GTA2 (1999) in the browser: WebAssembly port with widescreen, map, and co-op / Gang Wars. Play: https://m1ste… (today)
