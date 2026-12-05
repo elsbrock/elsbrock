@@ -24,9 +24,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.8.0](https://github.com/elsbrock/pinna/releases/tag/v0.8.0), today) - Open, local-first voice satellite OS for the Amazon Echo family
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 6 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
-- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.37.0](https://github.com/0xERR0R/blocky/releases/tag/v0.37.0), 1 week ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.0](https://github.com/elsbrock/pinna/releases/tag/v0.9.0), today) - Open, local-first voice satellite OS for the Amazon Echo family
+- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), today) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 1 week ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.6](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.6), 2 weeks ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 2 weeks ago) - An application that aims to replace mouse movements with keyboard!
 
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [qu8n/mddog](https://github.com/qu8n/mddog) - Read Markdown in your terminal like it's on GitHub or Obsidian. (today)
-- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) - Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy too… (today)
-- [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex) - Open-source router and token management gateway (today)
-- [eclipse-biscuit/biscuit](https://github.com/eclipse-biscuit/biscuit) - delegated, decentralized, capabilities based authorization token (today)
-- [M1sterMo/gta2-browser](https://github.com/M1sterMo/gta2-browser) - GTA2 (1999) in the browser: WebAssembly port with widescreen, map, and co-op / Gang Wars. Play: https://m1ste… (today)
+- [pithings/unkernel](https://github.com/pithings/unkernel) - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. (today)
+- [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available… (today)
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (today)
+- [qu8n/mddog](https://github.com/qu8n/mddog) - Read Markdown in your terminal like it's on GitHub or Obsidian. (yesterday)
+- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) - Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy too… (yesterday)
