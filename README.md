@@ -2,16 +2,16 @@
 
 #### ✍️ Latest from my blog
 
-- [Pinna: a local voice satellite OS for the Echo and Echo Dot (2nd gen)](https://blog.iodev.org/blog/pinna-voice-satellite-os-echo/) (1 week ago)
-- [End-to-end Assist pipeline streaming TTS on LibreEcho](https://blog.iodev.org/blog/libreecho-home-assistant-voice-latency/) (2 weeks ago)
-- [Install LibreEcho on an Amazon Echo 2nd Gen](https://blog.iodev.org/blog/install-libreecho-amazon-echo-2nd-gen/) (3 weeks ago)
+- [Pinna: a local voice satellite OS for the Echo and Echo Dot (2nd gen)](https://blog.iodev.org/blog/pinna-voice-satellite-os-echo/) (2 weeks ago)
+- [End-to-end Assist pipeline streaming TTS on LibreEcho](https://blog.iodev.org/blog/libreecho-home-assistant-voice-latency/) (3 weeks ago)
+- [Install LibreEcho on an Amazon Echo 2nd Gen](https://blog.iodev.org/blog/install-libreecho-amazon-echo-2nd-gen/) (4 weeks ago)
 
 #### 👷 Check out what I'm currently working on
 
 - [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (today)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (2 weeks ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (2 weeks ago)
-- [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (2 weeks ago)
+- [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (3 weeks ago)
 - [elsbrock/mautrix-chatto](https://github.com/elsbrock/mautrix-chatto) - Chat with Chatto communities via Matrix. (3 weeks ago)
 
 #### 🌱 My latest projects
@@ -24,8 +24,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.0](https://github.com/elsbrock/pinna/releases/tag/v0.9.0), today) - Open, local-first voice satellite OS for the Amazon Echo family
-- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), today) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), today) - Open, local-first voice satellite OS for the Amazon Echo family
+- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), yesterday) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 1 week ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.6](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.6), 2 weeks ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 2 weeks ago) - An application that aims to replace mouse movements with keyboard!
@@ -34,14 +34,14 @@
 
 - [feat: add opt-in unsigned FIT builds](https://github.com/Gamer92000/cannoli-os-builder/pull/1) on [Gamer92000/cannoli-os-builder](https://github.com/Gamer92000/cannoli-os-builder) (open, 1 week ago)
 - [tflite: read SQUARED\_DIFFERENCE](https://github.com/sonos/tract/pull/3414) on [sonos/tract](https://github.com/sonos/tract) (merged, 2 weeks ago)
-- [fix: mark the Giza EVT arch timer always-on](https://github.com/aslater3/LibreEcho-Linux/pull/17) on [aslater3/LibreEcho-Linux](https://github.com/aslater3/LibreEcho-Linux) (open, 2 weeks ago)
-- [fix(esphomed): play the announcement when its preannounce chime fails](https://github.com/aslater3/LibreEcho-UI/pull/535) on [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (merged, 2 weeks ago)
-- [fix(wlan): release every RX reorder hole when the miss timeout expires](https://github.com/aslater3/LibreEcho-mt8163-connectivity/pull/3) on [aslater3/LibreEcho-mt8163-connectivity](https://github.com/aslater3/LibreEcho-mt8163-connectivity) (merged, 2 weeks ago)
+- [fix: mark the Giza EVT arch timer always-on](https://github.com/aslater3/LibreEcho-Linux/pull/17) on [aslater3/LibreEcho-Linux](https://github.com/aslater3/LibreEcho-Linux) (open, 3 weeks ago)
+- [fix(esphomed): play the announcement when its preannounce chime fails](https://github.com/aslater3/LibreEcho-UI/pull/535) on [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (merged, 3 weeks ago)
+- [fix(wlan): release every RX reorder hole when the miss timeout expires](https://github.com/aslater3/LibreEcho-mt8163-connectivity/pull/3) on [aslater3/LibreEcho-mt8163-connectivity](https://github.com/aslater3/LibreEcho-mt8163-connectivity) (merged, 3 weeks ago)
 
 #### ⭐ Recent Stars
 
-- [pithings/unkernel](https://github.com/pithings/unkernel) - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. (today)
-- [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available… (today)
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (today)
-- [qu8n/mddog](https://github.com/qu8n/mddog) - Read Markdown in your terminal like it's on GitHub or Obsidian. (yesterday)
-- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) - Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy too… (yesterday)
+- [pithings/unkernel](https://github.com/pithings/unkernel) - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. (yesterday)
+- [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available… (yesterday)
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone (yesterday)
+- [qu8n/mddog](https://github.com/qu8n/mddog) - Read Markdown in your terminal like it's on GitHub or Obsidian. (2 days ago)
+- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) - Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy too… (2 days ago)
