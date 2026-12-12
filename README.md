@@ -9,7 +9,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (today)
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (4 days ago)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (5 days ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (3 weeks ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (3 weeks ago)
 - [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (3 weeks ago)
@@ -24,10 +24,10 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 5 days ago) - Open, local-first voice satellite OS for the Amazon Echo family
-- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 6 days ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 1 week ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
-- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.6](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.6), 3 weeks ago)
+- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), today)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 6 days ago) - Open, local-first voice satellite OS for the Amazon Echo family
+- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 1 week ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 2 weeks ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 3 weeks ago) - An application that aims to replace mouse movements with keyboard!
 
 #### 🔨 Recent pull requests to other projects
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [Maintainerr/Maintainerr](https://github.com/Maintainerr/Maintainerr) - Looks and smells like Seerr, does the opposite. A library maintenance tool for Plex, Jellyfin and Emby. (today)
-- [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux (yesterday)
-- [radiocolin/StoneFruit](https://github.com/radiocolin/StoneFruit) - PebbleOS running natively on Apple Watch, with an iPhone companion for apps, PebbleKit JS, timeline, weather… (yesterday)
-- [mixpeek/awesome-object-storage](https://github.com/mixpeek/awesome-object-storage) - A curated, opinionated guide to S3-compatible object storage — 21 providers, pricing, features, gotchas, and… (2 days ago)
-- [Yata-Dash/Yata-Dash](https://github.com/Yata-Dash/Yata-Dash) - A dashboard to monitor all your trackers in one place. (3 days ago)
+- [arterialist/kube32](https://github.com/arterialist/kube32) - Kubernetes-compatible control plane, Kubelet agent, and WebAssembly runtime for ESP32 microcontrollers (today)
+- [nikhils4/github-unwrapped](https://github.com/nikhils4/github-unwrapped) - Type any GitHub username. Get the story of their public code as animated cards. No login. (today)
+- [solarkennedy/karavel](https://github.com/solarkennedy/karavel) - A Kubernetes control plane built to run a million nodes (today)
+- [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon. (today)
+- [fxgl/steamac](https://github.com/fxgl/steamac) - Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers,… (today)
