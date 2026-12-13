@@ -2,17 +2,17 @@
 
 #### ✍️ Latest from my blog
 
-- [Pinna: a local voice satellite OS for the Echo and Echo Dot (2nd gen)](https://blog.iodev.org/blog/pinna-voice-satellite-os-echo/) (2 weeks ago)
-- [End-to-end Assist pipeline streaming TTS on LibreEcho](https://blog.iodev.org/blog/libreecho-home-assistant-voice-latency/) (3 weeks ago)
+- [Pinna: a local voice satellite OS for the Echo and Echo Dot (2nd gen)](https://blog.iodev.org/blog/pinna-voice-satellite-os-echo/) (3 weeks ago)
+- [End-to-end Assist pipeline streaming TTS on LibreEcho](https://blog.iodev.org/blog/libreecho-home-assistant-voice-latency/) (4 weeks ago)
 - [Install LibreEcho on an Amazon Echo 2nd Gen](https://blog.iodev.org/blog/install-libreecho-amazon-echo-2nd-gen/) (1 month ago)
 
 #### 👷 Check out what I'm currently working on
 
 - [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (today)
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (5 days ago)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (6 days ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (3 weeks ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (3 weeks ago)
-- [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (3 weeks ago)
+- [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (4 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -24,8 +24,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), today)
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 6 days ago) - Open, local-first voice satellite OS for the Amazon Echo family
+- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), yesterday)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 1 week ago) - Open, local-first voice satellite OS for the Amazon Echo family
 - [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 1 week ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 2 weeks ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 3 weeks ago) - An application that aims to replace mouse movements with keyboard!
@@ -34,14 +34,14 @@
 
 - [feat: add opt-in unsigned FIT builds](https://github.com/Gamer92000/cannoli-os-builder/pull/1) on [Gamer92000/cannoli-os-builder](https://github.com/Gamer92000/cannoli-os-builder) (open, 2 weeks ago)
 - [tflite: read SQUARED\_DIFFERENCE](https://github.com/sonos/tract/pull/3414) on [sonos/tract](https://github.com/sonos/tract) (merged, 3 weeks ago)
-- [fix: mark the Giza EVT arch timer always-on](https://github.com/aslater3/LibreEcho-Linux/pull/17) on [aslater3/LibreEcho-Linux](https://github.com/aslater3/LibreEcho-Linux) (open, 3 weeks ago)
-- [fix(esphomed): play the announcement when its preannounce chime fails](https://github.com/aslater3/LibreEcho-UI/pull/535) on [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (merged, 3 weeks ago)
-- [fix(wlan): release every RX reorder hole when the miss timeout expires](https://github.com/aslater3/LibreEcho-mt8163-connectivity/pull/3) on [aslater3/LibreEcho-mt8163-connectivity](https://github.com/aslater3/LibreEcho-mt8163-connectivity) (merged, 3 weeks ago)
+- [fix: mark the Giza EVT arch timer always-on](https://github.com/aslater3/LibreEcho-Linux/pull/17) on [aslater3/LibreEcho-Linux](https://github.com/aslater3/LibreEcho-Linux) (open, 4 weeks ago)
+- [fix(esphomed): play the announcement when its preannounce chime fails](https://github.com/aslater3/LibreEcho-UI/pull/535) on [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (merged, 4 weeks ago)
+- [fix(wlan): release every RX reorder hole when the miss timeout expires](https://github.com/aslater3/LibreEcho-mt8163-connectivity/pull/3) on [aslater3/LibreEcho-mt8163-connectivity](https://github.com/aslater3/LibreEcho-mt8163-connectivity) (merged, 4 weeks ago)
 
 #### ⭐ Recent Stars
 
-- [arterialist/kube32](https://github.com/arterialist/kube32) - Kubernetes-compatible control plane, Kubelet agent, and WebAssembly runtime for ESP32 microcontrollers (today)
-- [nikhils4/github-unwrapped](https://github.com/nikhils4/github-unwrapped) - Type any GitHub username. Get the story of their public code as animated cards. No login. (today)
-- [solarkennedy/karavel](https://github.com/solarkennedy/karavel) - A Kubernetes control plane built to run a million nodes (today)
-- [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon. (today)
-- [fxgl/steamac](https://github.com/fxgl/steamac) - Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers,… (today)
+- [arterialist/kube32](https://github.com/arterialist/kube32) - Kubernetes-compatible control plane, Kubelet agent, and WebAssembly runtime for ESP32 microcontrollers (yesterday)
+- [nikhils4/github-unwrapped](https://github.com/nikhils4/github-unwrapped) - Type any GitHub username. Get the story of their public code as animated cards. No login. (yesterday)
+- [solarkennedy/karavel](https://github.com/solarkennedy/karavel) - A Kubernetes control plane built to run a million nodes (yesterday)
+- [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon. (yesterday)
+- [fxgl/steamac](https://github.com/fxgl/steamac) - Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers,… (yesterday)
