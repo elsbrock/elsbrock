@@ -8,8 +8,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (2 days ago)
-- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (3 days ago)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (3 days ago)
+- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (4 days ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (1 month ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (1 month ago)
 - [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (1 month ago)
@@ -24,7 +24,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 4 days ago)
+- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 5 days ago)
 - [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 1 week ago) - Open, local-first voice satellite OS for the Amazon Echo family
 - [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 1 week ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 2 weeks ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [openDECTcell/opendectcell](https://github.com/openDECTcell/opendectcell) - Open DECT base station for OpenWrt on FRITZ!Box hardware: DECT stack, SIP bridge and LuCI app (today)
-- [tuct/alpstuga-esphome](https://github.com/tuct/alpstuga-esphome) - IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a X… (yesterday)
-- [arterialist/kube32](https://github.com/arterialist/kube32) - Kubernetes-compatible control plane, Kubelet agent, and WebAssembly runtime for ESP32 microcontrollers (4 days ago)
-- [nikhils4/github-unwrapped](https://github.com/nikhils4/github-unwrapped) - Type any GitHub username. Get the story of their public code as animated cards. No login. (4 days ago)
-- [solarkennedy/karavel](https://github.com/solarkennedy/karavel) - A Kubernetes control plane built to run a million nodes (4 days ago)
+- [tuananh/fastvm](https://github.com/tuananh/fastvm) - Hardware-isolated microVMs that snap awake in milliseconds. (today)
+- [openDECTcell/opendectcell](https://github.com/openDECTcell/opendectcell) - Open DECT base station for OpenWrt on FRITZ!Box hardware: DECT stack, SIP bridge and LuCI app (yesterday)
+- [tuct/alpstuga-esphome](https://github.com/tuct/alpstuga-esphome) - IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a X… (2 days ago)
+- [arterialist/kube32](https://github.com/arterialist/kube32) - Kubernetes-compatible control plane, Kubelet agent, and WebAssembly runtime for ESP32 microcontrollers (5 days ago)
+- [nikhils4/github-unwrapped](https://github.com/nikhils4/github-unwrapped) - Type any GitHub username. Get the story of their public code as animated cards. No login. (5 days ago)
