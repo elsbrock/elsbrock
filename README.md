@@ -8,8 +8,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (4 days ago)
-- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (5 days ago)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (5 days ago)
+- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (6 days ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (1 month ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (1 month ago)
 - [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (1 month ago)
@@ -24,10 +24,10 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 6 days ago)
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), today) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 1 week ago)
 - [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 1 week ago) - Open, local-first voice satellite OS for the Amazon Echo family
-- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 1 week ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.11](https://github.com/sonos/tract/releases/tag/v0.23.11), 2 weeks ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 2 weeks ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 1 month ago) - An application that aims to replace mouse movements with keyboard!
 
 #### 🔨 Recent pull requests to other projects
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) (today)
-- [AgusNicco/DirtyWrap](https://github.com/AgusNicco/DirtyWrap) (today)
-- [tuananh/fastvm](https://github.com/tuananh/fastvm) - Hardware-isolated microVMs that snap awake in milliseconds. (yesterday)
-- [openDECTcell/opendectcell](https://github.com/openDECTcell/opendectcell) - Open DECT base station for OpenWrt on FRITZ!Box hardware: DECT stack, SIP bridge and LuCI app (2 days ago)
-- [tuct/alpstuga-esphome](https://github.com/tuct/alpstuga-esphome) - IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a X… (3 days ago)
+- [QuackHack-McBlindy/nixos-anytime](https://github.com/QuackHack-McBlindy/nixos-anytime) - NixOS-anytime automatically installs the users operating system, completely offline via USB. (today)
+- [pgsty/silo](https://github.com/pgsty/silo) - S3-Compatible Object Storage. A MinIO fork maintained by PGSTY (today)
+- [master4824/gta4-reversed](https://github.com/master4824/gta4-reversed) - Open-source C++20 reverse engineering and runtime reimplementation of GTA IV (1.0.7.0 x86) (today)
+- [yeet-src/pfw](https://github.com/yeet-src/pfw) - An XDP L7 firewall as a yeet service, with pfw to pull and apply pfw-C policy (today)
+- [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) - Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyrosc… (today)
