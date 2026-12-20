@@ -2,14 +2,14 @@
 
 #### ✍️ Latest from my blog
 
-- [Pinna: a local voice satellite OS for the Echo and Echo Dot (2nd gen)](https://blog.iodev.org/blog/pinna-voice-satellite-os-echo/) (3 weeks ago)
+- [Pinna: a local voice satellite OS for the Echo and Echo Dot (2nd gen)](https://blog.iodev.org/blog/pinna-voice-satellite-os-echo/) (4 weeks ago)
 - [End-to-end Assist pipeline streaming TTS on LibreEcho](https://blog.iodev.org/blog/libreecho-home-assistant-voice-latency/) (1 month ago)
 - [Install LibreEcho on an Amazon Echo 2nd Gen](https://blog.iodev.org/blog/install-libreecho-amazon-echo-2nd-gen/) (1 month ago)
 
 #### 👷 Check out what I'm currently working on
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (5 days ago)
-- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (6 days ago)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (today)
+- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (today)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (1 month ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (1 month ago)
 - [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (1 month ago)
@@ -24,9 +24,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), today) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), yesterday) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 1 week ago)
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 1 week ago) - Open, local-first voice satellite OS for the Amazon Echo family
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 2 weeks ago) - Open, local-first voice satellite OS for the Amazon Echo family
 - [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 2 weeks ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 1 month ago) - An application that aims to replace mouse movements with keyboard!
 
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [QuackHack-McBlindy/nixos-anytime](https://github.com/QuackHack-McBlindy/nixos-anytime) - NixOS-anytime automatically installs the users operating system, completely offline via USB. (today)
-- [pgsty/silo](https://github.com/pgsty/silo) - S3-Compatible Object Storage. A MinIO fork maintained by PGSTY (today)
-- [master4824/gta4-reversed](https://github.com/master4824/gta4-reversed) - Open-source C++20 reverse engineering and runtime reimplementation of GTA IV (1.0.7.0 x86) (today)
-- [yeet-src/pfw](https://github.com/yeet-src/pfw) - An XDP L7 firewall as a yeet service, with pfw to pull and apply pfw-C policy (today)
-- [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) - Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyrosc… (today)
+- [anthropics/rattle](https://github.com/anthropics/rattle) (today)
+- [anthonynsimon/bild](https://github.com/anthonynsimon/bild) - Image processing algorithms in pure Go (today)
+- [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) - Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay. (today)
+- [karanb192/awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods) - 9,500+ Claude Code mods, with what each one can access before you install it. Context and usage meters, promp… (today)
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or… (today)
