@@ -8,8 +8,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (today)
 - [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (today)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (yesterday)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (1 month ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (1 month ago)
 - [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (1 month ago)
@@ -24,7 +24,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), yesterday) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), 2 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 1 week ago)
 - [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 2 weeks ago) - Open, local-first voice satellite OS for the Amazon Echo family
 - [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 2 weeks ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [anthropics/rattle](https://github.com/anthropics/rattle) (today)
-- [anthonynsimon/bild](https://github.com/anthonynsimon/bild) - Image processing algorithms in pure Go (today)
-- [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) - Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay. (today)
-- [karanb192/awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods) - 9,500+ Claude Code mods, with what each one can access before you install it. Context and usage meters, promp… (today)
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or… (today)
+- [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) - A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Lo… (today)
+- [anthropics/rattle](https://github.com/anthropics/rattle) (yesterday)
+- [anthonynsimon/bild](https://github.com/anthonynsimon/bild) - Image processing algorithms in pure Go (yesterday)
+- [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) - Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay. (yesterday)
+- [karanb192/awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods) - 9,500+ Claude Code mods, with what each one can access before you install it. Context and usage meters, promp… (yesterday)
