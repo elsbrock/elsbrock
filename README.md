@@ -2,14 +2,14 @@
 
 #### ✍️ Latest from my blog
 
-- [Pinna: a local voice satellite OS for the Echo and Echo Dot (2nd gen)](https://blog.iodev.org/blog/pinna-voice-satellite-os-echo/) (4 weeks ago)
+- [Pinna: a local voice satellite OS for the Echo and Echo Dot (2nd gen)](https://blog.iodev.org/blog/pinna-voice-satellite-os-echo/) (1 month ago)
 - [End-to-end Assist pipeline streaming TTS on LibreEcho](https://blog.iodev.org/blog/libreecho-home-assistant-voice-latency/) (1 month ago)
 - [Install LibreEcho on an Amazon Echo 2nd Gen](https://blog.iodev.org/blog/install-libreecho-amazon-echo-2nd-gen/) (1 month ago)
 
 #### 👷 Check out what I'm currently working on
 
 - [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (today)
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (yesterday)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (2 days ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (1 month ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (1 month ago)
 - [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (1 month ago)
@@ -24,7 +24,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), 2 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), 3 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 1 week ago)
 - [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 2 weeks ago) - Open, local-first voice satellite OS for the Amazon Echo family
 - [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 2 weeks ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) - A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Lo… (today)
-- [anthropics/rattle](https://github.com/anthropics/rattle) (yesterday)
-- [anthonynsimon/bild](https://github.com/anthonynsimon/bild) - Image processing algorithms in pure Go (yesterday)
-- [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer) - Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay. (yesterday)
-- [karanb192/awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods) - 9,500+ Claude Code mods, with what each one can access before you install it. Context and usage meters, promp… (yesterday)
+- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps (today)
+- [spillrs/spill](https://github.com/spillrs/spill) - A BitTorrent engine and daemon for modern swarms (today)
+- [Project-ELYX/ATor](https://github.com/Project-ELYX/ATor) - See which Anna's Archive torrents are dying, and get a list that fits your disk. (today)
+- [picogeeks/blip](https://github.com/picogeeks/blip) - A lightweight internet speed test utility (TUI & command), written in Rust. (today)
+- [Kheopsian/Hydranos](https://github.com/Kheopsian/Hydranos) - Self-hosted BitTorrent client built to seed over a million torrents from one box. Rust engine, live web UI, R… (today)
