@@ -9,7 +9,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (today)
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (3 days ago)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (4 days ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (1 month ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (1 month ago)
 - [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (1 month ago)
@@ -24,10 +24,10 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), 4 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.39.0](https://github.com/0xERR0R/blocky/releases/tag/v0.39.0), today) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), 5 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 1 week ago)
 - [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 2 weeks ago) - Open, local-first voice satellite OS for the Amazon Echo family
-- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.38.0](https://github.com/0xERR0R/blocky/releases/tag/v0.38.0), 2 weeks ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 1 month ago) - An application that aims to replace mouse movements with keyboard!
 
 #### 🔨 Recent pull requests to other projects
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps (yesterday)
-- [spillrs/spill](https://github.com/spillrs/spill) - A BitTorrent engine and daemon for modern swarms (yesterday)
-- [Project-ELYX/ATor](https://github.com/Project-ELYX/ATor) - See which Anna's Archive torrents are dying, and get a list that fits your disk. (yesterday)
-- [picogeeks/blip](https://github.com/picogeeks/blip) - A lightweight internet speed test utility (TUI & command), written in Rust. (yesterday)
-- [Kheopsian/Hydranos](https://github.com/Kheopsian/Hydranos) - Self-hosted BitTorrent client built to seed over a million torrents from one box. Rust engine, live web UI, R… (yesterday)
+- [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything. (today)
+- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps (2 days ago)
+- [spillrs/spill](https://github.com/spillrs/spill) - A BitTorrent engine and daemon for modern swarms (2 days ago)
+- [Project-ELYX/ATor](https://github.com/Project-ELYX/ATor) - See which Anna's Archive torrents are dying, and get a list that fits your disk. (2 days ago)
+- [picogeeks/blip](https://github.com/picogeeks/blip) - A lightweight internet speed test utility (TUI & command), written in Rust. (2 days ago)
