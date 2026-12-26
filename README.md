@@ -8,8 +8,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (yesterday)
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (5 days ago)
+- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (2 days ago)
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (6 days ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (1 month ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (1 month ago)
 - [aslater3/LibreEcho-UI](https://github.com/aslater3/LibreEcho-UI) (1 month ago)
@@ -24,9 +24,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.39.0](https://github.com/0xERR0R/blocky/releases/tag/v0.39.0), yesterday) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
-- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), 6 days ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
-- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 1 week ago)
+- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.39.0](https://github.com/0xERR0R/blocky/releases/tag/v0.39.0), 2 days ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
+- [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), 1 week ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.7](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.7), 2 weeks ago)
 - [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.9.1](https://github.com/elsbrock/pinna/releases/tag/v0.9.1), 2 weeks ago) - Open, local-first voice satellite OS for the Amazon Echo family
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 1 month ago) - An application that aims to replace mouse movements with keyboard!
 
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything. (yesterday)
-- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps (3 days ago)
-- [spillrs/spill](https://github.com/spillrs/spill) - A BitTorrent engine and daemon for modern swarms (3 days ago)
-- [Project-ELYX/ATor](https://github.com/Project-ELYX/ATor) - See which Anna's Archive torrents are dying, and get a list that fits your disk. (3 days ago)
-- [picogeeks/blip](https://github.com/picogeeks/blip) - A lightweight internet speed test utility (TUI & command), written in Rust. (3 days ago)
+- [ente/ente](https://github.com/ente/ente) - 💚 End-to-end encrypted cloud for everything. (2 days ago)
+- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps (4 days ago)
+- [spillrs/spill](https://github.com/spillrs/spill) - A BitTorrent engine and daemon for modern swarms (4 days ago)
+- [Project-ELYX/ATor](https://github.com/Project-ELYX/ATor) - See which Anna's Archive torrents are dying, and get a list that fits your disk. (4 days ago)
+- [picogeeks/blip](https://github.com/picogeeks/blip) - A lightweight internet speed test utility (TUI & command), written in Rust. (4 days ago)
