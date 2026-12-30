@@ -9,8 +9,8 @@
 #### 👷 Check out what I'm currently working on
 
 - [elsbrock/pinna](https://github.com/elsbrock/pinna) - Open, local-first voice satellite OS for the Amazon Echo family (today)
-- [elsbrock/plundrio](https://github.com/elsbrock/plundrio) - 🏴‍☠️ put.io download client for \*arr implementing the transmission RPC interface (today)
-- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (5 days ago)
+- [elsbrock/plundrio](https://github.com/elsbrock/plundrio) - 🏴‍☠️ put.io download client for \*arr implementing the transmission RPC interface (yesterday)
+- [elsbrock/hetzner-radar](https://github.com/elsbrock/hetzner-radar) - 🕵️Track prices of the Hetzner dedicated server auction (6 days ago)
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) - An application that aims to replace mouse movements with keyboard! (1 month ago)
 - [sonos/tract](https://github.com/sonos/tract) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference (1 month ago)
 
@@ -24,9 +24,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.10.0](https://github.com/elsbrock/pinna/releases/tag/v0.10.0), today) - Open, local-first voice satellite OS for the Amazon Echo family
-- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.8](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.8), today)
-- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.39.0](https://github.com/0xERR0R/blocky/releases/tag/v0.39.0), 5 days ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
+- [elsbrock/pinna](https://github.com/elsbrock/pinna) ([v0.10.0](https://github.com/elsbrock/pinna/releases/tag/v0.10.0), yesterday) - Open, local-first voice satellite OS for the Amazon Echo family
+- [aslater3/LibreEcho](https://github.com/aslater3/LibreEcho) ([radar-puffin-v0.14.8](https://github.com/aslater3/LibreEcho/releases/tag/radar-puffin-v0.14.8), yesterday)
+- [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ([v0.39.0](https://github.com/0xERR0R/blocky/releases/tag/v0.39.0), 6 days ago) - Fast and lightweight DNS proxy as ad-blocker for local network with many features
 - [sonos/tract](https://github.com/sonos/tract) ([v0.23.12](https://github.com/sonos/tract/releases/tag/v0.23.12), 1 week ago) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
 - [MontyTheSoftwareEngineer/fievel](https://github.com/MontyTheSoftwareEngineer/fievel) ([2.1.1](https://github.com/MontyTheSoftwareEngineer/fievel/releases/tag/2.1.1), 1 month ago) - An application that aims to replace mouse movements with keyboard!
 
@@ -40,8 +40,8 @@
 
 #### ⭐ Recent Stars
 
-- [cloudflare/actors](https://github.com/cloudflare/actors) - An easier way to build with Cloudflare Durable Objects (today)
-- [friendlymatthew/pleasant](https://github.com/friendlymatthew/pleasant) - iterator based GPU computing (today)
-- [anchore/grype-db](https://github.com/anchore/grype-db) (yesterday)
-- [nix-community/vulnix](https://github.com/nix-community/vulnix) - Vulnerability (CVE) scanner for Nix/NixOS \[maintainer=@henrirosten\] (2 days ago)
-- [tiiuae/sbomnix](https://github.com/tiiuae/sbomnix) - SBOM, provenance, dependency graph, and vulnerability tools for Nix. (2 days ago)
+- [mattbirchler/workbench](https://github.com/mattbirchler/workbench) - A lean Mac terminal for working across many projects with Claude Code (today)
+- [cloudflare/actors](https://github.com/cloudflare/actors) - An easier way to build with Cloudflare Durable Objects (yesterday)
+- [friendlymatthew/pleasant](https://github.com/friendlymatthew/pleasant) - iterator based GPU computing (yesterday)
+- [anchore/grype-db](https://github.com/anchore/grype-db) (2 days ago)
+- [nix-community/vulnix](https://github.com/nix-community/vulnix) - Vulnerability (CVE) scanner for Nix/NixOS \[maintainer=@henrirosten\] (3 days ago)
